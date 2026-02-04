@@ -1,0 +1,13 @@
+## This file is a template for local.properties
+## Copy this file to local.properties and add your API keys
+
+# Location of the SDK (required by Android Studio)
+sdk.dir=C\:\\Users\\YourUsername\\AppData\\Local\\Android\\Sdk
+
+# API Keys for security services
+# Get your VirusTotal API key from: https://www.virustotal.com/gui/join-us
+VIRUSTOTAL_API_KEY=your_virustotal_api_key_here
+
+# Get your Google Safe Browsing API key from: https://console.cloud.google.com/apis/credentials
+GOOGLE_SAFEBROWSING_API_KEY=your_google_safebrowsing_api_key_here
+
